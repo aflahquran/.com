@@ -1,7 +1,7 @@
 // Sirf is file ko edit karein.
 const CONFIG = {
  scriptUrl: "https://script.google.com/macros/s/AKfycbzgheesUGYLwGCNWLhhsWcCgej4igJgC9u2eesbzVN2xEo-82cmjUrMBCrmGaJDsZGT/exec",
-  downloadUrl: "https://median.co/share/krqppqm#apk",
+  downloadUrl: "https://median.co/share/yeqlkxq#apk",
   social: {
     facebook: "https://www.facebook.com/share/1KUFAE8VN2/",   
     youtube: "https://youtube.com/@aflahquranacademy85",
